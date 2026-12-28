@@ -2,7 +2,6 @@
 
 Final-year engineering student (master's-level diploma, Data Engineering) at ENSMR, Mines de Rabat, Morocco. Software and AI.
 
-Looking for a 4 to 6 month end-of-studies internship from January 2027, then a PhD.
 
 ## What I work on
 - RAG systems, AI agents and MCP
